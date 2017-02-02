@@ -1,5 +1,3 @@
-Welcome to the spring-data-tarantool wiki!
-
 ## Tarantool 
 
 [Tarantool](http://tarantool.org) is a Lua application server integrated with a database management system. 
