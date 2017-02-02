@@ -133,6 +133,9 @@ public interface PersonRepository extends CrudRepository<User, Long> {
 ```
 
 **NOTE** Only properties mapped with @Index are supported 
+
 **NOTE** It's user responsibility to create index for this field
+
 **NOTE** Or and And keywords are not supported as it can't be done by Tarantool client
+
 **NOTE** GreaterThan and other comparison keywords are not supported yet.
