@@ -10,7 +10,7 @@ Spring Data Tarantool is built on top of tarantool/tarantool-java version 1.7.1 
 ### Connecting to tarantool 
 TarantoolClient is used behind the scene so it should be configured before starting e.g.:
 
-```(java)
+```java
         @Bean
         @Autowired
         public TarantoolClient tarantoolClient(
@@ -125,7 +125,7 @@ public void basicCrudOperations() {
 
 Query methods allow automatic derivation of simple finder queries from the method name.
 
-```
+```java
 public interface PersonRepository extends CrudRepository<User, Long> {
 
   List<User> findByName(String name);
