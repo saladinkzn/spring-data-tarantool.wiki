@@ -48,7 +48,7 @@ To access domain entities stored in Tarantool you can use repository support.
 
 _Sample Entity_
 ```java
-@SpaceId(512)
+@KeySpace("user")
 public class User {
     @Id
     @Tuple(index = 0)
@@ -57,7 +57,7 @@ public class User {
     public String name;
 }
 ```
-As you can see we need to add some annotations to Pojo to make Spring Data Tarantool store it in database. `@SpaceId` annotation configures id of space in which entity would be stored. `@Id` annotation defines field that stores keys. @Tuple annotation allows to specify property order in tuple.
+As you can see we need to add some annotations to Pojo to make Spring Data Tarantool store it in database. `@KeySpace` annotation configures name of space in which entity would be stored. `@Id` annotation defines field that stores keys. @Tuple annotation allows to specify property order in tuple.
 
 **NOTE** It's responsibility of user to create space and supply correct @Id index.
 
